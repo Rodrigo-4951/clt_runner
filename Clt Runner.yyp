@@ -35,6 +35,9 @@
   },
   "name":"Clt Runner",
   "resources":[
+    {"id":{"name":"obj_clt","path":"objects/obj_clt/obj_clt.yy",},},
+    {"id":{"name":"obj_comida","path":"objects/obj_comida/obj_comida.yy",},},
+    {"id":{"name":"obj_cozinha","path":"objects/obj_cozinha/obj_cozinha.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_prox","path":"objects/obj_prox/obj_prox.yy",},},
     {"id":{"name":"room_pg1","path":"rooms/room_pg1/room_pg1.yy",},},
@@ -42,6 +45,8 @@
     {"id":{"name":"room_pg3","path":"rooms/room_pg3/room_pg3.yy",},},
     {"id":{"name":"room_pg4","path":"rooms/room_pg4/room_pg4.yy",},},
     {"id":{"name":"room_rua","path":"rooms/room_rua/room_rua.yy",},},
+    {"id":{"name":"snd_bg","path":"sounds/snd_bg/snd_bg.yy",},},
+    {"id":{"name":"snd_collect","path":"sounds/snd_collect/snd_collect.yy",},},
     {"id":{"name":"spr_background","path":"sprites/spr_background/spr_background.yy",},},
     {"id":{"name":"spr_chocolate","path":"sprites/spr_chocolate/spr_chocolate.yy",},},
     {"id":{"name":"spr_clt","path":"sprites/spr_clt/spr_clt.yy",},},
