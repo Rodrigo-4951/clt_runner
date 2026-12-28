@@ -1,1 +1,2 @@
-game_end()
+game_restart()
+global.pontuacao = 0
